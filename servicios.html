@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Satronix Vigo</title>
+    <meta name="description" content="Reparación profesional de TV, equipos de sonido y antenas en Vigo.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/logo.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo-container">
+                <img src="img/logo.jpeg" alt="Logotipo de Satronix Vigo" class="logo-img">
+            </a>
+            
+            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-links" id="nav-list">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="presupuesto.html" class="nav-btn">Presupuesto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="services" style="min-height: 80vh; padding-top: 120px;">
+        <div class="container">
+            <h2 class="section-title">Servicios Técnicos Especializados</h2>
+            <div class="services-grid">
+                <article class="service-card">
+                    <img src="img/reparacion.jpg" alt="Técnico reparando televisor" class="img-serv">
+                    <h3>Reparaciones</h3>
+                    <p>Gestionamos de forma profesional el cambio de pantallas rotas, sustitución de baterías agotadas, reparación de conectores de carga y diagnóstico de averías internas.</p>
+                </article>
+                <article class="service-card">
+                    <img src="img/mantenimiento.jpg" alt="Mantenimiento preventivo de equipos" class="img-serv">
+                    <h3>Mantenimiento</h3>
+                    <p>Optimizamos el rendimiento de todos tus dispositivos, realizamos limpiezas integrales de sistema, desinfección completa de virus y revisiones preventivas.</p>
+                </article>
+                <article class="service-card">
+                    <img src="img/instalacion.jpg" alt="Instalación de antenas" class="img-serv">
+                    <h3>Instalaciones</h3>
+                    <p>Realizamos la instalación experta de sistemas operativos como Windows y Linux, puesta en marcha de aplicaciones y software específico.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/34886127051" class="whatsapp-btn" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 <strong>Satronix</strong>. Todos los derechos reservados. | Av. García Barbón 58, Vigo.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const navList = document.getElementById('nav-list');
+        menuToggle.addEventListener('click', () => {
+            navList.classList.toggle('active');
+            menuToggle.classList.toggle('is-active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto Online | Satronix Vigo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/logo.jpeg">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo-container">
+                <img src="img/logo.jpeg" alt="Satronix Logo" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Volver al Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="form-section">
+        <div class="container-form">
+            <h2>Solicitar Presupuesto Gratis</h2>
+            <form action="https://formspree.io/f/xpqyrqer" method="POST" class="presupuesto-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre y Apellidos</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+                <div class="form-group">
+                    <label for="dispositivo">Dispositivo</label>
+                    <select id="dispositivo" name="dispositivo">
+                        <option value="tv">Tablet</option>
+                        <option value="sonido">Portátil</option>
+                        <option value="movil">Móvil</option>
+                        <option value="pc">PC</option>
+                        <option value="otro">Otros</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="descripcion">¿Qué le ocurre?</label>
+                    <textarea id="descripcion" name="descripcion" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-enviar">Enviar Solicitud</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 20px;">
+        <p>© 2026 Satronix - Tu SAT en Vigo.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satronix | Servicio Técnico de Móviles e Informática en Vigo</title>
+    <meta name="description" content="Reparación profesional de móviles, tablets, PC y portátiles en Vigo.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/logo.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo-container">
+                <img src="img/logo.jpeg" alt="Logotipo de Satronix Vigo" class="logo-img">
+            </a>
+            
+            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú de navegación">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-links" id="nav-list">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="presupuesto.html" class="nav-btn">Presupuesto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="inicio" style="height: 60vh; background: url('img/hero-bg.jpeg') center center; background-size: cover; border-bottom: 4px solid #3498db;">
+    </header>
+
+    <section style="background-color: #1a2a3a; color: #ffffff; padding: 80px 20px; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 2.5rem; margin-bottom: 20px;">Expertos en Reparación de Móviles e Informática en Vigo</h1>
+            <p style="font-size: 1.2rem; margin-bottom: 40px; line-height: 1.6;">Servicio técnico profesional de móviles, tablets, PC y portátiles. Además, en nuestra tienda Infosat ofrecemos <strong>recargas, envíos de dinero y activaciones de SIM</strong>.</p>
+            <div class="hero-btns">
+                <a href="presupuesto.html" class="btn-primary">Pedir Presupuesto</a>
+                <a href="servicios.html" class="btn-secondary">Nuestros Servicios</a>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/34886127051" class="whatsapp-btn" target="_blank" rel="noopener" title="Chat por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 <strong>Satronix</strong>. Todos los derechos reservados. | Av. García Barbón 58, Vigo.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const navList = document.getElementById('nav-list');
+
+        menuToggle.addEventListener('click', () => {
+            navList.classList.toggle('active');
+            menuToggle.classList.toggle('is-active');
+        });
+    </script>
+
+</body>
+</html>
