@@ -385,3 +385,22 @@ body {
     }
 }
 
+/* --- CORRECCIÓN DE IMAGEN DE FONDO EN MÓVIL --- */
+@media (max-width: 768px) {
+    #inicio {
+        /* Reducimos la altura para que la imagen no necesite estirarse tanto */
+        height: 35vh !important; 
+        
+        /* Centramos la imagen para que el recorte sea equitativo */
+        background-position: center center !important;
+        
+        /* Evitamos el efecto parallax que a veces causa zoom en iPhone/Android */
+        background-attachment: scroll !important;
+    }
+
+    /* Ajuste opcional: si el texto del Hero se pisa, bajamos el tamaño */
+    .hero h1 {
+        font-size: 1.8rem !important;
+    }
+}
+
