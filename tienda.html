@@ -1,216 +1,52 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tienda Móviles y Accesorios | Satronix Vigo</title>
-    <meta name="description" content="Venta de smartphones, accesorios y protectores en Vigo. Los mejores móviles con garantía en Satronix.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="img/logo.jpeg">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        .phones-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            margin-bottom: 60px;
-        }
-        .phone-card {
-            background: #fff;
-            border-radius: 15px;
-            overflow: hidden;
-            border: 1px solid #eee;
-            transition: 0.3s;
-            text-align: center;
-            padding-bottom: 20px;
-        }
-        .phone-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-        }
-        .phone-img {
-            width: 100%;
-            height: 250px;
-            object-fit: contain;
-            background: #f9f9f9;
-            padding: 20px;
-        }
-        .phone-info h3 { margin: 15px 0 5px; color: #333; }
-        .phone-price { color: #3498db; font-size: 1.4rem; font-weight: bold; margin-bottom: 15px; }
-        .btn-buy {
-            display: inline-block;
-            padding: 10px 20px;
-            background: #25d366;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-            font-size: 0.9rem;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda | Satronix Vigo — Móviles y accesorios</title>
+<meta name="description" content="Tienda Satronix en Vigo: móviles desde 50 €, auriculares, altavoces, informática, memorias USB y servicios exprés en tienda.">
+<link rel="icon" href="img/logo.jpeg">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <nav class="navbar">
-        <div class="container">
-            <a href="index.html" class="logo-container">
-                <img src="img/logo.jpeg" alt="Logotipo de Satronix Vigo" class="logo-img">
-            </a>
-            
-            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-
-            <ul class="nav-links" id="nav-list">
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="tienda.html">Tienda</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-                <li><a href="presupuesto.html" class="nav-btn">Presupuesto</a></li>
-            </ul>
-        </div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Satronix, ir al inicio">
+      <img src="img/logo.jpeg" alt="Logotipo de Satronix — Innovación Tecnológica" class="brand-logo">
+      <span class="brand-text"><strong>SATRONIX</strong><small>Innovación Tecnológica · Vigo</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="tienda.html" class="active" aria-current="page">Tienda</a></li><li><a href="contacto.html">Contacto</a></li>
+        <li><a class="nav-cta" href="presupuesto.html">Presupuesto</a></li>
+        <li><a class="nav-phone" href="tel:+34886127051">☎ 886 12 70 51</a></li>
+        <li><a class="nav-wa" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
     </nav>
+  </div>
+</header>
+<main>
 
-    <section class="shop-page" style="padding: 120px 0 80px 0; min-height: 85vh;">
-        <div class="container">
-            <h1 class="section-title">Nuestra Tienda en Vigo</h1>
-            
-            <h2 style="margin-bottom: 30px; color: #1a2a3a; border-left: 5px solid #3498db; padding-left: 15px;">Móviles Disponibles</h2>
-            <div class="phones-grid">
-                <div class="phone-card">
-                    <img src="img/daewoo.png" alt="Smartphone de última generación" class="phone-img">
-                    <div class="phone-info">
-                        <h3>DAEWOO</h3>
-                        <p style="padding: 0 15px; font-size: 0.9rem; color: #666;">Doble pantalla de 2.8" y 1.77", 32MB RAM|ROM, Batería de 1000 mAh, Dual Sim.</p>
-                        <p class="phone-price">Desde 50€</p>
-                        <a href="https://wa.me/34886127051?text=Hola,%20estoy%20interesado%20en%20comprar%20un%20móvil" class="btn-buy" target="_blank">
-                            <i class="fab fa-whatsapp"></i> Preguntar Stock
-                        </a>
-                    </div>
-                </div>
-
-                <div class="phone-card">
-                    <img src="img/artfone.png" alt="Artfone" class="phone-img">
-                    <div class="phone-info">
-                        <h3>Artfone</h3>
-                        <p style="padding: 0 15px; font-size: 0.9rem; color: #666;">Botón de Socorro, Linterna, Batería de larga duración, Altavoces de gran calidad.</p>
-                        <p class="phone-price">Desde 50€</p>
-                        <a href="https://wa.me/34886127051?text=Hola,%20estoy%20interesado%20en%20comprar%20un%20móvil" class="btn-buy" target="_blank">
-                            <i class="fab fa-whatsapp"></i> Preguntar Stock
-                        </a>
-                    </div>
-                </div>
-
-                <div class="phone-card">
-                    <img src="img/ZTE.png" alt="Smartphone económico" class="phone-img">
-                    <div class="phone-info">
-                        <h3>ZTE Blade V70 Max</h3>
-                        <p style="padding: 0 15px; font-size: 0.9rem; color: #666;">256GB de almacenamiento, 12RAM (8GB-4GB), Pantalla de 6.9" 120HZ, Batería de 5200 mAh, Cámara AI 50MP, AI nubia.</p>
-                        <p class="phone-price">Desde 150€</p>
-                        <a href="https://wa.me/34886127051?text=Hola,%20estoy%20interesado%20en%20comprar%20un%20móvil" class="btn-buy" target="_blank">
-                            <i class="fab fa-whatsapp"></i> Preguntar Stock
-                        </a>
-                    </div>
-                </div>
-
-                <div class="phone-card">
-                    <img src="img/samsung.jpeg" alt="Samsung Galaxy A26 5G color verde menta" class="phone-img">
-                    <div class="phone-info">
-                        <h3>Samsung Galaxy A26 5G</h3>
-                        <p style="padding: 0 15px; font-size: 0.9rem; color: #666;">256 GB de almacenamiento, 8GB RAM, 6.7" FHD+ Super AMOLED, Exynos 1580, 5000 mAh, Android 15.</p>
-                        <p class="phone-price">Desde 295€</p>
-                        <a href="https://wa.me/34886127051?text=Hola,%20estoy%20interesado%20en%20comprar%20un%20móvil" class="btn-buy" target="_blank">
-                            <i class="fab fa-whatsapp"></i> Preguntar Stock
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <h2 style="margin-bottom: 30px; color: #1a2a3a; border-left: 5px solid #3498db; padding-left: 15px; margin-top: 60px;">Categorías de Accesorios</h2>
-            
-            <div class="shop-grid">
-                <div class="shop-card">
-                    <i class="fas fa-headphones" style="font-size: 3rem; color: #3498db; margin-bottom: 15px;"></i>
-                    <h3>Auriculares</h3>
-                    <p style="margin-bottom: 20px;">6 modelos disponibles.</p>
-                    <a href="auriculares.html" class="btn-buy" style="background-color: #3498db;"><i class="fas fa-eye"></i> Ver Modelos</a>
-                </div>
-
-                <div class="shop-card">
-                    <i class="fas fa-volume-up" style="font-size: 3rem; color: #3498db; margin-bottom: 15px;"></i>
-                    <h3>Altavoces</h3>
-                    <p style="margin-bottom: 20px;">3 modelos de alta calidad.</p>
-                    <a href="altavoces.html" class="btn-buy" style="background-color: #3498db;"><i class="fas fa-eye"></i> Ver Modelos</a>
-                </div>
-
-                <div class="shop-card">
-                    <i class="fas fa-laptop" style="font-size: 3rem; color: #3498db; margin-bottom: 15px;"></i>
-                    <h3>Informática</h3>
-                    <p style="margin-bottom: 20px;">Teclados de ordenador y accesorios.</p>
-                    <a href="informatica.html" class="btn-buy" style="background-color: #3498db;"><i class="fas fa-eye"></i> Ver Modelos</a>
-                </div>
-
-                <div class="shop-card">
-                    <i class="fas fa-usb" style="font-size: 3rem; color: #3498db; margin-bottom: 15px;"></i>
-                    <h3>Memorias USB</h3>
-                    <p style="margin-bottom: 20px;">Capacidades de 8GB, 64GB y 128GB.</p>
-                    <a href="usb.html" class="btn-buy" style="background-color: #3498db;"><i class="fas fa-eye"></i> Ver Modelos</a>
-                </div>
-            </div>
-
-            <h2 style="margin-bottom: 30px; color: #1a2a3a; border-left: 5px solid #3498db; padding-left: 15px; margin-top: 60px;">Servicios Express en Tienda</h2>
-            <div class="shop-grid">
-                <div class="shop-card highlight">
-                    <i class="fas fa-print" style="font-size: 2.5rem; color: #3498db; margin-bottom: 20px;"></i>
-                    <h3>Fotocopias e Impresión</h3>
-                    <p>Imprime tus documentos rápidamente desde un pendrive o enviándolos por WhatsApp.</p>
-                </div>
-                <div class="shop-card">
-                    <i class="fas fa-shield-alt" style="font-size: 2.5rem; color: #3498db; margin-bottom: 20px;"></i>
-                    <h3>Protectores de Hidrogel</h3>
-                    <p>Cortamos e instalamos el protector en el acto para cualquier modelo de móvil o dispositivo.</p>
-                </div>
-                <div class="shop-card">
-                    <i class="fas fa-plug" style="font-size: 2.5rem; color: #3498db; margin-bottom: 20px;"></i>
-                    <h3>Cargadores y Cables</h3>
-                    <p>Accesorios certificados de alta calidad para evitar daños en la batería de tu dispositivo.</p>
-                </div>
-                
-                <div class="shop-card">
-                    <i class="fas fa-sim-card" style="font-size: 2.5rem; color: #3498db; margin-bottom: 20px;"></i>
-                    <h3>Activación de SIM</h3>
-                    <p>Alta y activación al instante de tarjetas SIM de prepago y contrato para las principales operadoras.</p>
-                </div>
-                <div class="shop-card">
-                    <i class="fas fa-mobile-alt" style="font-size: 2.5rem; color: #3498db; margin-bottom: 20px;"></i>
-                    <h3>Recargas de Saldo</h3>
-                    <p>Recargas móviles nacionales e internacionales al momento, de forma rápida y segura.</p>
-                </div>
-                <div class="shop-card">
-                    <i class="fas fa-money-bill-wave" style="font-size: 2.5rem; color: #3498db; margin-bottom: 20px;"></i>
-                    <h3>Envíos de Dinero</h3>
-                    <p>Envía dinero a tus familiares y amigos en el extranjero con las mejores tasas y total garantía.</p>
-                </div>
-            </div>
-                
-        </div>
-    </section>
-
-    <footer style="background: #1a1a1a; color: white; padding: 40px 0; text-align: center;">
-        <div class="container">
-            <p>© 2026 <strong>Satronix</strong>. Av. García Barbón 58, Vigo.</p>
-        </div>
-    </footer>
-
-    <script>
-        const menuToggle = document.getElementById('mobile-menu');
-        const navList = document.getElementById('nav-list');
-        menuToggle.addEventListener('click', () => {
-            navList.classList.toggle('active');
-            menuToggle.classList.toggle('is-active');
-        });
-    </script>
+<section class="page-head"><div class="container"><h1>Nuestra tienda en Vigo</h1><p>Móviles y accesorios con asesoramiento en tienda. Pregunta stock por WhatsApp antes de venir.</p></div></section>
+<section class="section"><div class="container">
+<h2>Móviles destacados</h2>
+<div class="grid grid-4"><article class="card product-card"><img src="img/daewoo.png" alt="Teléfono móvil Daewoo de doble pantalla" loading="lazy"><h3>DAEWOO</h3><p>Doble pantalla de 2,8" y 1,77", 32 MB RAM/ROM, batería de 1000 mAh y Dual SIM.</p><p class="price">Desde 50 €</p><a class="btn btn-wa" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20preguntar%20por%20el%20stock%20del%20DAEWOO%20%28Desde%2050%20%E2%82%AC%29." target="_blank" rel="noopener">Preguntar stock</a></article><article class="card product-card"><img src="img/artfone.png" alt="Teléfono móvil Artfone con botón de socorro" loading="lazy"><h3>Artfone</h3><p>Botón de socorro, linterna, batería de larga duración y altavoces de gran calidad.</p><p class="price">Desde 50 €</p><a class="btn btn-wa" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20preguntar%20por%20el%20stock%20del%20Artfone%20%28Desde%2050%20%E2%82%AC%29." target="_blank" rel="noopener">Preguntar stock</a></article><article class="card product-card"><img src="img/ZTE.png" alt="ZTE Blade V70 Max" loading="lazy"><h3>ZTE Blade V70 Max</h3><p>256 GB de almacenamiento, pantalla de 6,9" a 120 Hz, batería de 5200 mAh y cámara AI de 50 MP.</p><p class="price">Desde 150 €</p><a class="btn btn-wa" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20preguntar%20por%20el%20stock%20del%20ZTE%20Blade%20V70%20Max%20%28Desde%20150%20%E2%82%AC%29." target="_blank" rel="noopener">Preguntar stock</a></article><article class="card product-card"><img src="img/samsung.jpeg" alt="Samsung Galaxy A26 5G" loading="lazy"><h3>Samsung Galaxy A26 5G</h3><p>256 GB, 8 GB de RAM, pantalla de 6,7" FHD+ Super AMOLED, batería de 5000 mAh y Android 15.</p><p class="price">Desde 295 €</p><a class="btn btn-wa" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20preguntar%20por%20el%20stock%20del%20Samsung%20Galaxy%20A26%205G%20%28Desde%20295%20%E2%82%AC%29." target="_blank" rel="noopener">Preguntar stock</a></article></div>
+<p class="note">Precios «desde» orientativos según modelo y disponibilidad. Confirma stock y precio final por WhatsApp o en tienda.</p>
+<h2 class="mt">Categorías de accesorios</h2>
+<div class="grid grid-4"><a class="card cat-card" href="auriculares.html"><div class="card-icon" aria-hidden="true">🎧</div><h3>Auriculares</h3><p>Modelos Bluetooth con y sin cancelación de ruido.</p><span class="card-link">Ver modelos →</span></a><a class="card cat-card" href="altavoces.html"><div class="card-icon" aria-hidden="true">🔊</div><h3>Altavoces</h3><p>Altavoces Bluetooth portátiles con luz RGB.</p><span class="card-link">Ver modelos →</span></a><a class="card cat-card" href="informatica.html"><div class="card-icon" aria-hidden="true">⌨️</div><h3>Informática</h3><p>Teclados, ratones y accesorios para tu ordenador.</p><span class="card-link">Ver modelos →</span></a><a class="card cat-card" href="usb.html"><div class="card-icon" aria-hidden="true">💾</div><h3>Memorias USB</h3><p>Pendrives de 8 GB, 64 GB y 128 GB.</p><span class="card-link">Ver modelos →</span></a></div>
+<h2 class="mt">Servicios exprés en tienda</h2>
+<div class="grid grid-3"><a class="card service-card" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20imprimir%20unos%20documentos." target="_blank" rel="noopener"><div class="card-icon" aria-hidden="true">✦</div><h3>Fotocopias e impresión</h3><p>Imprime desde un pendrive o enviando el documento por WhatsApp.</p><span class="card-link">Consultar por WhatsApp →</span></a><a class="card service-card" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20un%20protector%20de%20hidrogel%20para%20mi%20m%C3%B3vil." target="_blank" rel="noopener"><div class="card-icon" aria-hidden="true">✦</div><h3>Protectores de hidrogel</h3><p>Corte e instalación en el acto para cualquier modelo.</p><span class="card-link">Consultar por WhatsApp →</span></a><a class="card service-card" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20busco%20un%20cargador%20o%20cable%20para%20mi%20dispositivo." target="_blank" rel="noopener"><div class="card-icon" aria-hidden="true">✦</div><h3>Cargadores y cables</h3><p>Accesorios de calidad para cuidar la batería de tu dispositivo.</p><span class="card-link">Consultar por WhatsApp →</span></a><a class="card service-card" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20activar%20una%20tarjeta%20SIM." target="_blank" rel="noopener"><div class="card-icon" aria-hidden="true">✦</div><h3>Activación de SIM</h3><p>Alta y activación al instante de SIM de prepago y contrato.</p><span class="card-link">Consultar por WhatsApp →</span></a><a class="card service-card" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20hacer%20una%20recarga%20de%20saldo." target="_blank" rel="noopener"><div class="card-icon" aria-hidden="true">✦</div><h3>Recargas de saldo</h3><p>Recargas nacionales e internacionales al momento.</p><span class="card-link">Consultar por WhatsApp →</span></a><a class="card service-card" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20informaci%C3%B3n%20para%20enviar%20dinero." target="_blank" rel="noopener"><div class="card-icon" aria-hidden="true">✦</div><h3>Envíos de dinero</h3><p>Envía dinero a familiares y amigos en el extranjero con total garantía.</p><span class="card-link">Consultar por WhatsApp →</span></a></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong>SATRONIX</strong><p>Innovación Tecnológica</p><p>Avenida de García Barbón 58, bajo C<br>36201 Vigo</p></div>
+    <div><strong>Contacto</strong><p><a href="tel:+34886127051">886 12 70 51</a></p><p><a href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">Escríbenos por WhatsApp</a></p><p><a href="presupuesto.html">Pedir presupuesto</a></p></div>
+    <div><strong>Síguenos</strong><p><a href="https://www.instagram.com/satronixtecnologia/" target="_blank" rel="noopener">Instagram @satronixtecnologia</a></p><p><a href="https://www.facebook.com/profile.php?id=61584166156101" target="_blank" rel="noopener">Facebook Satronix Tecnologia</a></p></div>
+  </div>
+  <div class="container footer-bottom">© 2026 Satronix. Todos los derechos reservados.</div>
+</footer>
+<a class="wa-float" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Hablar con Satronix por WhatsApp">WhatsApp</a>
+<script src="script.js"></script>
 </body>
 </html>

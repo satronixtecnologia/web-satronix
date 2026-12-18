@@ -1,75 +1,52 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto y Ubicación | Satronix Vigo</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="img/logo.jpeg">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto y ubicación | Satronix Vigo</title>
+<meta name="description" content="Contacta con Satronix: Avenida de García Barbón 58, bajo C, 36201 Vigo. Teléfono y WhatsApp 886 12 70 51. Instagram @satronixtecnologia.">
+<link rel="icon" href="img/logo.jpeg">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <nav class="navbar">
-        <div class="container">
-            <a href="index.html" class="logo-container">
-                <img src="img/logo.jpeg" alt="Satronix Logo" class="logo-img">
-            </a>
-            
-            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-
-            <ul class="nav-links" id="nav-list">
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="servicios.html">Servicios</a></li>
-                <li><a href="tienda.html">Tienda</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-                <li><a href="presupuesto.html" class="nav-btn">Presupuesto</a></li>
-            </ul>
-        </div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Satronix, ir al inicio">
+      <img src="img/logo.jpeg" alt="Logotipo de Satronix — Innovación Tecnológica" class="brand-logo">
+      <span class="brand-text"><strong>SATRONIX</strong><small>Innovación Tecnológica · Vigo</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="tienda.html">Tienda</a></li><li><a href="contacto.html" class="active" aria-current="page">Contacto</a></li>
+        <li><a class="nav-cta" href="presupuesto.html">Presupuesto</a></li>
+        <li><a class="nav-phone" href="tel:+34886127051">☎ 886 12 70 51</a></li>
+        <li><a class="nav-wa" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
     </nav>
+  </div>
+</header>
+<main>
 
-    <section class="contact-page" style="padding-top: 100px;">
-        <div class="container">
-            <h1 class="section-title">Contacta con Nosotros</h1>
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <div class="info-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h4>Ubicación</h4>
-                        <p>Av. García Barbón 58, 36201 Vigo, Pontevedra</p>
-                    </div>
-                    <div class="info-card">
-                        <i class="fas fa-phone-alt"></i>
-                        <h4>Teléfono</h4>
-                        <p><a href="tel:+34886127051">886 127 051</a></p>
-                    </div>
-                    <div class="info-card">
-                        <i class="fab fa-whatsapp"></i>
-                        <h4>WhatsApp</h4>
-                        <p><a href="https://wa.me/34886127051" target="_blank">Escríbenos directamente</a></p>
-                    </div>
-                </div>
-                <div class="contact-map">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2954.123456789!2d-8.717!3d42.237!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2f626600000000%3A0x0!2sAv.%20Garc%C3%ADa%20Barb%C3%B3n%2C%2058%2C%2036201%20Vigo!5e0!3m2!1ses!2ses!4v1234567890" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer style="text-align: center; padding: 20px; background: #f4f4f4; margin-top: 40px;">
-        <p>© 2026 Satronix Vigo - Todos los derechos reservados</p>
-    </footer>
-
-    <script>
-        const menuToggle = document.getElementById('mobile-menu');
-        const navList = document.getElementById('nav-list');
-        menuToggle.addEventListener('click', () => {
-            navList.classList.toggle('active');
-        });
-    </script>
+<section class="page-head"><div class="container"><h1>Contacto y ubicación</h1><p>Estamos en García Barbón, en pleno centro de Vigo. Ven a vernos o escríbenos.</p></div></section>
+<section class="section"><div class="container split">
+<div class="contact-list">
+  <div class="info-box"><h2>Dirección</h2><p>Avenida de García Barbón 58, bajo C<br>36201 Vigo</p><p><a href="https://www.google.com/maps/search/?api=1&query=Avenida+de+Garc%C3%ADa+Barb%C3%B3n+58+bajo+C+36201+Vigo" target="_blank" rel="noopener">Abrir en Google Maps →</a></p></div>
+  <div class="info-box"><h2>Teléfono y WhatsApp</h2><p><a class="big-phone" href="tel:+34886127051">886 12 70 51</a></p><div class="btn-row"><a class="btn btn-wa" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn-outline" href="presupuesto.html">Pedir presupuesto</a></div></div>
+  <div class="info-box"><h2>Horario</h2><p><strong>Horario de invierno:</strong> 9:30–13:30 y 16:00–20:00</p><p><strong>Horario de verano:</strong> continuo, 10:00–18:00</p></div>
+  <div class="info-box"><h2>Redes sociales</h2><p><a href="https://www.instagram.com/satronixtecnologia/" target="_blank" rel="noopener">Instagram @satronixtecnologia</a></p><p><a href="https://www.facebook.com/profile.php?id=61584166156101" target="_blank" rel="noopener">Facebook Satronix Tecnologia</a></p></div>
+</div>
+<div class="map-wrap"><iframe title="Mapa de Satronix, Avenida de García Barbón 58, bajo C, Vigo" src="https://www.google.com/maps?q=Avenida%20de%20Garc%C3%ADa%20Barb%C3%B3n%2058%2C%20bajo%20C%2C%2036201%20Vigo&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong>SATRONIX</strong><p>Innovación Tecnológica</p><p>Avenida de García Barbón 58, bajo C<br>36201 Vigo</p></div>
+    <div><strong>Contacto</strong><p><a href="tel:+34886127051">886 12 70 51</a></p><p><a href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">Escríbenos por WhatsApp</a></p><p><a href="presupuesto.html">Pedir presupuesto</a></p></div>
+    <div><strong>Síguenos</strong><p><a href="https://www.instagram.com/satronixtecnologia/" target="_blank" rel="noopener">Instagram @satronixtecnologia</a></p><p><a href="https://www.facebook.com/profile.php?id=61584166156101" target="_blank" rel="noopener">Facebook Satronix Tecnologia</a></p></div>
+  </div>
+  <div class="container footer-bottom">© 2026 Satronix. Todos los derechos reservados.</div>
+</footer>
+<a class="wa-float" href="https://wa.me/34886127051?text=Hola%20Satronix%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Hablar con Satronix por WhatsApp">WhatsApp</a>
+<script src="script.js"></script>
 </body>
 </html>
